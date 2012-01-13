@@ -27,7 +27,7 @@ result=fsWin.findSync(pathToFind,[syncCallback]);
 - `isProgressiveMode` is a bollean value to determine whether to use progressive mode, the default value is false.
 - `callback` is a function to make callback with. in basic mode this function takes only one argument `result`. in progressive mode this function takes 2 arguments `event` and `message`. for details see example.
 - `syncCallback` is a function to make sync callback with. if this argument is specified, `fsWin.findSync` will running in progressive mode. the `syncCallBack` function takes only one argument `file` to receive each file at a time. for example if there are 10 files found, this callback will be called 10 times. all callbacks return before the the main function returns.
-- in basic mode, `result` is a array that contains all found files. in progressive mode `result` is a number to indicate how many files are found.
+- in basic mode, `result` is an array that contains all found files. in progressive mode, `result` is a number to indicate how many files are found.
 
 ### example
 
