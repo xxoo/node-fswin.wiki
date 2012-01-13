@@ -17,7 +17,7 @@ succeeded=fsWin.setAttributesSync(pathToFileOrDir,attributes);
 - `pathToFileOrDir` is a string that specifies the path to a file to directory.
 - `attributes` is a object that contains new attributes you want to set. for details see example
 - `callback` is a function that to make callback with. it takes only one argument `succeeded`.
-- `succeeded` is a bollean value to indicate is this operation completed successfully.
+- `succeeded` is a bollean value to indicate whether this operation completed successfully.
 
 ### example
 
