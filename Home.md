@@ -1,4 +1,4 @@
-**fsWin structure:**
+**structure of fsWin:**
 
 - version(string)
 - ntfs(object)
