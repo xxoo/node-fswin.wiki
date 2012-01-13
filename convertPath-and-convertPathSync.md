@@ -19,7 +19,7 @@ result=fsWin.convertPathSync(pathToConvert,[isLong]);
 - `pathToConvert` is a string that specifies the path to convert.
 - `callback` is a function to make callback with. it takes only one argument `result`.
 - `isLong` is a boolean value to determine the result will be a long or a short path. default value is false.
-- `result` is a string that the sync function returns or the async callback passed in.
+- `result` is a string to indicate the converted path.
 
 ### example
 
