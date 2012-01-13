@@ -35,12 +35,9 @@ var attributes={
 };
 
 //sync
-```javascript
 console.log(fsWin.setAttributesSync(pathToFileOrDir,attributes)?'done':'can not set');
-```
 
 //async
-```javascript
 console.log(fsWin.setAttributes(pathToFileOrDir,attributes,function(succeeded){
 	console.log(succeeded?'done':'can not set');
 })?'job queued':'failed to queue job');
