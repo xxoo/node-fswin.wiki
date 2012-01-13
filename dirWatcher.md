@@ -64,6 +64,6 @@ var watcher=new fsWin.dirWatcher(//the 'new' operator can be ignored
 		//	console.log('no need to close the watcher again.');
 		//}
 	},
-	options//not required, and this is the default value since filesize+lastwrite is always enough to determine a content change in most case.
+	options//not required, and this is the default value since filesize+lastwrite is always enough to indicate a content change in most case.
 );
 ```
