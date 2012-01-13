@@ -64,7 +64,7 @@ console.log(fsWin.find(path,function(files){
 	for(i=0;i<files.length;i++){
 		console.log(files[i].LONG_NAME+'	'+(files[i].IS_DIRECTORY?'<DIR>':files[i].SIZE));
 	}
-})?'succeeded':'failed');
+})?'job queued':'failed to queue job');
 
 //async progressive mode
 console.log(fsWin.find(path,function(event,message){
@@ -80,5 +80,5 @@ console.log(fsWin.find(path,function(event,message){
 	}else if(event==='INTERRUPTED'){
 		console.log('this operation is interrupted by user. found '+message+' file(s) or dir(s)');
 	}
-},true)?'succeeded':'failed');
+},true)?'job queued':'failed to queue job');
 ```
