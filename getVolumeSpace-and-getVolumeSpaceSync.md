@@ -30,5 +30,5 @@ console.log('total space is: '+result.TOTAL+' Bytes, free sapce is'+result.FREE+
 //async
 console.log(fsWin.getVolumeSpace(volume,function(result){
 	console.log('total space is: '+result.TOTAL+' Bytes, free sapce is'+result.FREE+' Bytes.');
-})?'succeeded':'failed');
+})?'job queued':'failed to queue job');
 ```
