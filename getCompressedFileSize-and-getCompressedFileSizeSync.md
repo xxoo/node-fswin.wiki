@@ -29,5 +29,5 @@ console.log('the compressed file size is: '+fsWin.ntfs.getCompressedFileSizeSync
 //async
 console.log(fsWin.ntfs.getCompressedFileSize(file,function(result){
 	console.log('the compressed file size is: '+result+' Bytes');
-})?'succeeded':'failed');
+})?'job queued':'failed to queue job');
 ```
