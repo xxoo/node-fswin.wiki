@@ -13,6 +13,7 @@ sync
 ```javascript
 result=fsWin.getVolumeSpaceSync(volume);
 ```
+
 - `volume` is a string that specifies the path to a volume.
 - `callback` is a function to make callback with. it takes only one argument `result`.
 - `result` is an object that contains to properties: `TOTAL` and `FREE`.
