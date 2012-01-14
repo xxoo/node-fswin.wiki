@@ -14,8 +14,8 @@ watcher = new fsWin.dirWatcher(dirToWatch,callback,[options]);
 ```
 
 - `watcher` is an object that constructed by `fsWin.dirWatcher`. it has a method `close()`.
-- `dirToWatch` is a string that specifies a relative or full path to the directory you want to watch.
-- `callback` is a function to make callback with. it accepts 2 arguments `event` and `message`. see the example for details.
+- `dirToWatch` is a string that specifies a directory you want to watch.
+- `callback` is a function to make callback with. it takes 2 arguments `event` and `message`. see the example for details.
 - `options` is not required, see the example for details.
 
 ### example
