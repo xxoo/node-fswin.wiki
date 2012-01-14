@@ -3,7 +3,7 @@
 - version(string)
 - ntfs(object)
     - [getCompressedFileSize](wiki/getCompressedFileSize-and-getCompressedFileSizeSync)(and sync)
-    - [getCompression](wiki/setCompression-and-setCompressionSync)(and sync)
+    - [setCompression](wiki/setCompression-and-setCompressionSync)(and sync)
     - [setShortName](wiki/setShortName-and-setShortNameSync)(and sync)
 - [dirWatcher](wiki/dirWatcher)(constructor)
 - [find](wiki/find-and-findSync)(and sync)
