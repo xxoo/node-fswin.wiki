@@ -7,6 +7,6 @@
 - [dirWatcher](wiki/dirWatcher)(constructor)
 - [find](wiki/find-and-findSync)(and sync)
 - [setAttributes](wiki/setAttributes-and-setAttributesSync)(and sync)
-- [splitPath](wiki/splitPath-and-splitPathSync)
+- [splitPath](wiki/splitPath)
 - [convertPath](wiki/convertPath-and-convertPathSync)(and sync)
 - [getVolumeSpace](wiki/getVolumeSpace-and-getVolumeSpaceSync)(and sync)
