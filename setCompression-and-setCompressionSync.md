@@ -1,6 +1,4 @@
-### introduction
-
-compress or decompress a file or directory on NTFS Volume.
+compress or decompress a file or directory on a NTFS Volume.
 
 ### usage
 
