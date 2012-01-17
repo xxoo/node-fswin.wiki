@@ -1,6 +1,4 @@
-### introduction
-
-these functions can get the total space and free space of a volume **for the current user**. which means the result could be different from the physical space when disk quota is enabled.
+get the total space and free space of a volume **for the current user**. which means the result can be different from the physical space when disk quota is enabled.
 
 ### usage
 
