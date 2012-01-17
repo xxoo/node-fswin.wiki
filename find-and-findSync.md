@@ -1,5 +1,3 @@
-### introduction
-
 find files or directories by path.
 
 these functions are like the dir command. using wild cards are allowed.
