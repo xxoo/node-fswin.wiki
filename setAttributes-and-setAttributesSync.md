@@ -1,5 +1,3 @@
-### introduction
-
 set attributes of a file or directory.
 
 ### usage
