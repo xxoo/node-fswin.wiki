@@ -1,8 +1,5 @@
-### introduction
+set or delete the 8.3 name of a file or directory on a ntfs volume. these functions have some requirements:
 
-set or delete the 8.3 name of a file or directory. these functions have some requirements:
-
-- NTFS file system
 - you may need to run as administrator
 - require win7 or latter to remove an existing short name
 - the registry key `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem\NtfsDisable8dot3NameCreation` must be 0(the default value).
