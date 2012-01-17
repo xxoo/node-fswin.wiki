@@ -1,6 +1,4 @@
-### introduction
-
-these functions can get the on disk size of a NTFS compressed file. and return the same value as the real size if the file is not compressed.
+get the on disk size of a NTFS compressed file. if the file is not compressed, these functions will return the same value as the file's real size.
 
 ### usage
 
