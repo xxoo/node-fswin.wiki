@@ -1,5 +1,3 @@
-### introduction
-
 converts paths between 8.3 name and long name.
 
 these functions require a filesystem or network I/O, so there are both a block and non-block versions.
