@@ -4,12 +4,12 @@ get the on disk size of a NTFS compressed file. if the file is not compressed, t
 
 async
 ```javascript
-fsWin.ntfs.getCompressedFileSize(file,callback);
+fsWin.ntfs.getCompressedSize(file,callback);
 ```
 
 sync
 ```javascript
-result=fsWin.ntfs.getCompressedFileSizeSync(file);
+result=fsWin.ntfs.getCompressedSizeSync(file);
 ```
 
 - `file` is a string that specifies the path to a file
@@ -22,10 +22,10 @@ var fsWin=require('./fsWin.node');
 var file='d:\\\\testfile.txt';
 
 //sync
-console.log('the compressed file size is: '+fsWin.ntfs.getCompressedFileSizeSync(file)+' Bytes');
+console.log('the compressed file size is: '+fsWin.ntfs.getCompressedSizeSync(file)+' Bytes');
 
 //async
-console.log(fsWin.ntfs.getCompressedFileSize(file,function(result){
+console.log(fsWin.ntfs.getCompressedSize(file,function(result){
 	console.log('the compressed file size is: '+result+' Bytes');
 })?'job queued':'failed to queue job');
 ```
