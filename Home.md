@@ -8,6 +8,6 @@
 - [`setAttributes`](wiki/setAttributes-and-setAttributesSync)(and sync)
 - [`splitPath`](wiki/splitPath)
 - `ntfs`(object)
-    - [`getCompressedFileSize`](wiki/getCompressedFileSize-and-getCompressedFileSizeSync)(and sync)
+    - [`getCompressedSize`](wiki/getCompressedSize-and-getCompressedSizeSync)(and sync)
     - [`setCompression`](wiki/setCompression-and-setCompressionSync)(and sync)
     - [`setShortName`](wiki/setShortName-and-setShortNameSync)(and sync)
