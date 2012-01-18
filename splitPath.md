@@ -1,9 +1,9 @@
-split a path to its parent and name that recognizes rootdirs(including local and network paths).
+a function to split a path to its parent and name that recognizes rootdirs(including local and network paths).
 if a path passed in is a rootdir the parent part will be empty, and the name is just the path itself.
 rootdirs always contain a trailing backslash, such as `C:\` or `\\mycomputer\sharedfolder\`.
 
-note: this function is only suitable for windows full paths. as its main target is to work with root paths.
-passing a relative path or any other kind of path will case an unexpected return value.
+note: this function is only suitable for windows full paths. since its main target is to work with root paths.
+passing in a relative path or any other kind of path will case an unexpected return value.
 
 ### usage
 
