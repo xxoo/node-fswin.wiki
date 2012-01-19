@@ -38,7 +38,7 @@ for(i=0;i<paths.length;i++){
 	})){
 		console.log('the async call will get your answer');
 	}else{
-		console.log('there is an unexpected error, the async call should not be called. but if it is called, do not trust the filename');
+		console.log('there is an unexpected error, the async call should not be called. but if it is called, do not trust the result');
 	}
 }
 ```
