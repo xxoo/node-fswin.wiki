@@ -21,7 +21,7 @@ result=fsWin.convertPathSync(pathToConvert,[isLong]);
 
 ```javascript
 var fsWin=require('fsWin.node');
-var paths=['C:\\\\PROGRA~1','C:\\\\program files\\\\Common Files','\\\\\\\\mycomputer\\\\sharefolder\\\\somedir\\\\anotherdir','c:\\\\','\\\\\\\\mycomputer\\\\sharefolder\\\\somedir','\\\\\\\\mycomputer\\\\sharedfolder\\\\'];
+var paths=['C:\\PROGRA~1','C:\\program files\\Common Files','\\\\mycomputer\\sharefolder\\somedir\\anotherdir','c:\\','\\\\mycomputer\\sharefolder\\somedir','\\\\mycomputer\\sharedfolder\\'];
 var i;
 //test the sync version
 //note: if the path does not exist, this function will return an empty string.
