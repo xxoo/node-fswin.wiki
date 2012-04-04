@@ -20,7 +20,7 @@ result=fsWin.getVolumeSpaceSync(volume);
 ### example
 ```javascript
 var fsWin=require('./fsWin.node');
-var volume='c:\\\\'
+var volume='c:\\'
 //sync
 var result=fsWin.getVolumeSpaceSync(volume);
 console.log('total space is: '+result.TOTAL+' Bytes, free sapce is'+result.FREE+' Bytes.');
