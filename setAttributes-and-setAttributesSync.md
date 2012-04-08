@@ -9,7 +9,7 @@ fsWin.setAttributes(pathToFileOrDir,attributes,[callback]);
 
 sync:
 ```javascript
-succeeded=fsWin.setAttributesSync(pathToFileOrDir,attributes);
+var succeeded=fsWin.setAttributesSync(pathToFileOrDir,attributes);
 ```
 
 - `pathToFileOrDir` is a string that specifies the path to a file to directory.
