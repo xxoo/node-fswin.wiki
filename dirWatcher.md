@@ -8,7 +8,7 @@ a directory watcher that supplies some feature the `fs.watch()` doesn't contain.
 ### usage
 
 ```javascript
-watcher = new fsWin.dirWatcher(dirToWatch,callback,[options]);
+var watcher = new fsWin.dirWatcher(dirToWatch,callback,[options]);
 ```
 
 - `watcher` is an object that constructed by `fsWin.dirWatcher`. it has a method `close()`.
