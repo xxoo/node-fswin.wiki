@@ -3,13 +3,15 @@ get the total space and free space of a volume **for the current user**. which m
 ### usage
 
 async:
+
 ```javascript
 fsWin.getVolumeSpace(volume,callback);
 ```
 
 sync:
+
 ```javascript
-result=fsWin.getVolumeSpaceSync(volume);
+var result=fsWin.getVolumeSpaceSync(volume);
 ```
 
 - `volume` is a string that specifies the path to a volume.
