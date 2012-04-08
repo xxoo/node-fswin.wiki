@@ -2,12 +2,12 @@ set attributes of a file or directory.
 
 ### usage
 
-async
+async:
 ```javascript
 fsWin.setAttributes(pathToFileOrDir,attributes,[callback]);
 ```
 
-sync
+sync:
 ```javascript
 succeeded=fsWin.setAttributesSync(pathToFileOrDir,attributes);
 ```
