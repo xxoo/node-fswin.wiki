@@ -3,11 +3,13 @@ converts paths between 8.3 name and long name. these functions require a filesys
 ### usage
 
 async:
+
 ```javascript
 fsWin.convertPath(pathToConvert,callback,[isLong]);
 ```
 
 sync:
+
 ```javascript
 result=fsWin.convertPathSync(pathToConvert,[isLong]);
 ```
