@@ -2,14 +2,16 @@ compress or decompress a file or directory on a NTFS Volume.
 
 ### usage
 
-async
+async:
+
 ```javascript
 fsWin.ntfs.setCompression(fileOrDir,[callback],[compress]);
 ```
 
-sync
+sync:
+
 ```javascript
-succeeded=fsWin.ntfs.setCompressionSync(fileOrDir,[compress]);
+var succeeded=fsWin.ntfs.setCompressionSync(fileOrDir,[compress]);
 ```
 
 - `fileOrDir` is a string that specifies a file or dircetory.
