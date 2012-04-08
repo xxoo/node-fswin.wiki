@@ -11,7 +11,7 @@ fsWin.convertPath(pathToConvert,callback,[isLong]);
 sync:
 
 ```javascript
-result=fsWin.convertPathSync(pathToConvert,[isLong]);
+var result=fsWin.convertPathSync(pathToConvert,[isLong]);
 ```
 
 - `pathToConvert` is a string that specifies the path to convert.
