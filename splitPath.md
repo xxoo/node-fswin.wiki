@@ -7,7 +7,7 @@ note: this function is only suitable for windows full paths. since its main targ
 ### usage
 
 ```javascript
-result=fsWin.splitPath(fullPath);
+var result=fsWin.splitPath(fullPath);
 ```
 
 - `fullPath` is a string that specifies the path to split
