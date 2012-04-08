@@ -3,11 +3,13 @@ set attributes of a file or directory.
 ### usage
 
 async:
+
 ```javascript
 fsWin.setAttributes(pathToFileOrDir,attributes,[callback]);
 ```
 
 sync:
+
 ```javascript
 var succeeded=fsWin.setAttributesSync(pathToFileOrDir,attributes);
 ```
