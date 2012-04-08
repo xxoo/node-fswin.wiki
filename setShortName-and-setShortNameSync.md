@@ -9,13 +9,15 @@ for details, see http://msdn.microsoft.com/en-us/library/aa365543
 
 ### usage
 async:
+
 ```javascript
 fsWin.ntfs.setShortName(pathToSet,[newShortName],[callback]);
 ```
 
 sync:
+
 ```javascript
-succeeded=fsWin.ntfs.setShortNameSync(pathToSet,[newShortName]);
+var succeeded=fsWin.ntfs.setShortNameSync(pathToSet,[newShortName]);
 ```
 
 - `pathToSet` is a string that specifies the path to a file or directory.
