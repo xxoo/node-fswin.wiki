@@ -8,11 +8,12 @@ for details, see http://msdn.microsoft.com/en-us/library/aa365543
 
 
 ### usage
-async
+async:
 ```javascript
 fsWin.ntfs.setShortName(pathToSet,[newShortName],[callback]);
 ```
-sync
+
+sync:
 ```javascript
 succeeded=fsWin.ntfs.setShortNameSync(pathToSet,[newShortName]);
 ```
