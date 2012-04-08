@@ -12,13 +12,15 @@ if you don't want to waste another I/O on each file for doing this job, try this
 ### usage
 
 async:
+
 ```javascript
 fsWin.find(pathToFind,callback,[isProgressiveMode]);
 ```
 
 sync:
+
 ```javascript
-result=fsWin.findSync(pathToFind,[syncCallback]);
+var result=fsWin.findSync(pathToFind,[syncCallback]);
 ```
 
 - `pathToFind` is a string specifies the path to find. it may contain wildcards.
