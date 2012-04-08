@@ -11,12 +11,12 @@ if you don't want to waste another I/O on each file for doing this job, try this
 
 ### usage
 
-async
+async:
 ```javascript
 fsWin.find(pathToFind,callback,[isProgressiveMode]);
 ```
 
-sync
+sync:
 ```javascript
 result=fsWin.findSync(pathToFind,[syncCallback]);
 ```
