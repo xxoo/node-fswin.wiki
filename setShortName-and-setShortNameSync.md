@@ -29,8 +29,8 @@ var succeeded=fsWin.ntfs.setShortNameSync(pathToSet,[newShortName]);
 ### example
 
 ```javascript
-var fsWin=require('./fsWin.node');
-var pathtoset='d:\\downloads';
+var fsWin=require('fsWin.node');
+var pathtoset='d:\\\\downloads';
 
 //sync version
 fsWin.findSync(pathtoset,function(file){
