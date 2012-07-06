@@ -17,7 +17,7 @@ var result=fsWin.splitPath(fullPath);
 
 ```javascript
 var fsWin=require('fsWin.node');
-var paths=['C:\\PROGRA~1','C:\\program files\\Common Files','\\\\mycomputer\\sharefolder\\somedir\\anotherdir','c:\\','\\\\mycomputer\\sharefolder\\somedir','\\\\mycomputer\\sharedfolder\\'];
+var paths=['C:\\\\PROGRA~1','C:\\\\program files\\\\Common Files','\\\\\\\\mycomputer\\\\sharefolder\\\\somedir\\\\anotherdir','c:\\\\','\\\\\\\\mycomputer\\\\sharefolder\\\\somedir','\\\\\\\\mycomputer\\\\sharedfolder\\\\'];
 var i,splittedpath;
 for(i=0;i<paths.length;i++){
 	splittedpath=fsWin.splitPath(paths[i]);
