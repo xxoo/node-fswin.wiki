@@ -20,8 +20,8 @@ var result=fsWin.ntfs.getCompressedSizeSync(file);
 
 ### example
 ```javascript
-var fsWin=require('./fsWin.node');
-var file='d:\\testfile.txt';
+var fsWin=require('fsWin.node');
+var file='d:\\\\testfile.txt';
 
 //sync
 console.log('the compressed file size is: '+fsWin.ntfs.getCompressedSizeSync(file)+' Bytes');
