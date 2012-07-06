@@ -22,8 +22,8 @@ var succeeded=fsWin.ntfs.setCompressionSync(fileOrDir,[compress]);
 ### example
 
 ```javascript
-var fsWin=require('./fsWin.node');
-var fileOrDir='d:\\test';
+var fsWin=require('fsWin.node');
+var fileOrDir='d:\\\\test';
 
 //sync
 console.log(fsWin.ntfs.setCompressionSync(fileOrDir,true)?'succeeded':'failed');
