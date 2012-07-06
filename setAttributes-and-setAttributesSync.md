@@ -22,8 +22,8 @@ var succeeded=fsWin.setAttributesSync(pathToFileOrDir,attributes);
 ### example
 
 ```javascript
-var fsWin=require('./fsWin.node');
-var pathToFileOrDir='d:\\test.txt';
+var fsWin=require('fsWin.node');
+var pathToFileOrDir='d:\\\\test.txt';
 var attributes={
 	IS_ARCHIVED:true,//true means yes
 	IS_HIDDEN:false,//false means no
