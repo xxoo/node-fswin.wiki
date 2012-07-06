@@ -33,7 +33,7 @@ var result=fsWin.findSync(pathToFind,[syncCallback]);
 
 ```javascript
 var fsWin=require('fsWin.node');
-var path='c:\\windows\\system32\\*';
+var path='c:\\\\windows\\\\system32\\\\*';
 
 //list property names of the file object that the following functions will return.
 //for more infomation see http://msdn.microsoft.com/en-us/library/aa365740
@@ -47,7 +47,7 @@ for(n in fsWin.find.returns){
 //sync basic mode
 var i;
 var files=fsWin.findSync(path);
-for(i=0;i<result.length;i++){
+for(i=0;i<files.length;i++){
 	console.log(files[i].LONG_NAME+'	'+(files[i].IS_DIRECTORY?'<DIR>':files[i].SIZE));
 }
 
