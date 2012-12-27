@@ -1,4 +1,4 @@
-a directory watcher that supplies some feature the `fs.watch()` doesn't contain.
+a directory watcher that supplies some feature the `fs.watch()` doesn't have.
 
 - directory tree watching(with higher performance then recursion functions).
 - more events(including added, removed, modified, renamed).
