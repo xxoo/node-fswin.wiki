@@ -38,9 +38,9 @@ for(i=0;i<paths.length;i++){
 			console.log('short name: "'+path+'" long name: "'+lpath+'"');
 		},true);
 	})){
-		console.log('the async call will get your answer');
+		console.log('the async call will be called');
 	}else{
-		console.log('there is an unexpected error, the async call should not be called. but if it is called, do not trust the result');
+		console.log('there is an unexpected error, the async call will not be called.');
 	}
 }
 ```
