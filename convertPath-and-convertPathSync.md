@@ -33,9 +33,9 @@ for(i=0;i<paths.length;i++){
 //test the async version
 //note: this function returns false before the async call if error occurs
 for(i=0;i<paths.length;i++){
-	if(fsWin.convertPath(paths[i],function(path){
-		this.convertPath(path,function(lpath){
-			console.log('short name: "'+path+'" long name: "'+lpath+'"');
+	if(fsWin.convertPath(paths[i],function(result){
+		this.convertPath(result,function(result2){
+			console.log('short name: "'+result+'" long name: "'+result2+'"');
 		},true);
 	})){
 		console.log('the async call will be called');
