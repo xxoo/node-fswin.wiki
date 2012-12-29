@@ -7,7 +7,7 @@ note: this function is only suitable for windows full paths. since its main targ
 ### usage
 
 ```javascript
-var result=fsWin.splitPath(fullPath);
+var result=fswin.splitPath(fullPath);
 ```
 
 - `fullPath` is a string that specifies the path to split
@@ -16,11 +16,11 @@ var result=fsWin.splitPath(fullPath);
 ### example
 
 ```javascript
-var fsWin=require('fswin');
+var fswin=require('fswin');
 var paths=['C:\\\\PROGRA~1','C:\\\\program files\\\\Common Files','\\\\\\\\mycomputer\\\\sharefolder\\\\somedir\\\\anotherdir','c:\\\\','\\\\\\\\mycomputer\\\\sharefolder\\\\somedir','\\\\\\\\mycomputer\\\\sharedfolder\\\\'];
 var i,splittedpath;
 for(i=0;i<paths.length;i++){
-	splittedpath=fsWin.splitPath(paths[i]);
-	console.log(paths[i]+'" is splitted to "'+splittedpath[fsWin.splitPath.returns.PARENT]+'" and "'+splittedpath[fsWin.splitPath.returns.NAME]+'"');
+	splittedpath=fswin.splitPath(paths[i]);
+	console.log(paths[i]+'" is splitted to "'+splittedpath[fswin.splitPath.returns.PARENT]+'" and "'+splittedpath[fswin.splitPath.returns.NAME]+'"');
 }
 ```
