@@ -14,25 +14,25 @@ if you don't want to waste another I/O on each file for doing this job, try this
 async:
 
 ```javascript
-fsWin.find(pathToFind,callback,[isProgressiveMode]);
+fswin.find(pathToFind,callback,[isProgressiveMode]);
 ```
 
 sync:
 
 ```javascript
-var result=fsWin.findSync(pathToFind,[syncCallback]);
+var result=fswin.findSync(pathToFind,[syncCallback]);
 ```
 
 - `pathToFind` is a string specifies the path to find. it may contain wildcards.
 - `isProgressiveMode` is a bollean value to determine whether to use progressive callback, the default value is false.
 - `callback` is a function to make callback with. in basic mode this function takes only one argument `result`. in progressive mode this function takes 2 arguments `event` and `message`. for details see example.
-- `syncCallback` is a function to make sync callback with. if this argument is specified, `fsWin.findSync` will running in progressive mode. the `syncCallBack` function takes only one argument `file` to receive each file at a time. for example if there are 10 files found, this callback will be called 10 times. all callbacks return before the the main function returns.
+- `syncCallback` is a function to make sync callback with. if this argument is specified, `fswin.findSync` will running in progressive mode. the `syncCallBack` function takes only one argument `file` to receive each file at a time. for example if there are 10 files found, this callback will be called 10 times. all callbacks return before the the main function returns.
 - in basic mode, `result` is an array that contains all found files. in progressive mode, `result` is a number to indicate how many files are found.
 
 ### example
 
 ```javascript
-var fsWin=require('fswin');
+var fswin=require('fswin');
 var path='c:\\\\windows\\\\system32\\\\*';
 
 //list property names of the file object that the following functions will return.
@@ -40,19 +40,19 @@ var path='c:\\\\windows\\\\system32\\\\*';
 //the value of property 'REPARSE_POINT_TAG' could be one of 'CSV', 'DEDUP', 'DFS', 'DFSR', 'HSM', 'HSM2',
 //'MOUNT_POINT', 'NFS', 'SIS', 'SYMLINK', 'WIM', 'UNKNOWN' and ''(an empty string means no tag)
 var n;
-for(n in fsWin.find.returns){
-	console.log(fsWin.find.returns[n]);
+for(n in fswin.find.returns){
+	console.log(fswin.find.returns[n]);
 }
 
 //sync basic mode
 var i;
-var files=fsWin.findSync(path);
+var files=fswin.findSync(path);
 for(i=0;i<files.length;i++){
 	console.log(files[i].LONG_NAME+'	'+(files[i].IS_DIRECTORY?'<DIR>':files[i].SIZE));
 }
 
 //sync progressive mode
-console.log('found '+fsWin.findSync(path,function(file){
+console.log('found '+fswin.findSync(path,function(file){
 	console.log(file.LONG_NAME+'	'+(file.IS_DIRECTORY?'<DIR>':file.SIZE));
 	if(file.LONG_NAME.toLowerCase()==='drivers'){
 		return true;//stop the search process by returning this value
@@ -60,7 +60,7 @@ console.log('found '+fsWin.findSync(path,function(file){
 })+' file(s) or dir(s)');
 
 //async basic mode
-console.log(fsWin.find(path,function(files){
+console.log(fswin.find(path,function(files){
 	var i;
 	for(i=0;i<files.length;i++){
 		console.log(files[i].LONG_NAME+'	'+(files[i].IS_DIRECTORY?'<DIR>':files[i].SIZE));
@@ -68,7 +68,7 @@ console.log(fsWin.find(path,function(files){
 })?'job queued':'failed to queue job');
 
 //async progressive mode
-console.log(fsWin.find(path,function(event,message){
+console.log(fswin.find(path,function(event,message){
 	if(event==='FOUND'){
 		console.log(message.LONG_NAME+'	'+(message.IS_DIRECTORY?'<DIR>':message.SIZE));
 		if(message.LONG_NAME.toLowerCase()==='shell32.dll'){
