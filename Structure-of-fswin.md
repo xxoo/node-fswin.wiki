@@ -1,4 +1,4 @@
-**`fswin` is an object that has following properties:**
+**`fswin` is an object that has following properties. click the link to see usage and examples.**
 
 - `version`(string)
 - [`convertPath`](wiki/convertPath-and-convertPathSync)(and sync)
