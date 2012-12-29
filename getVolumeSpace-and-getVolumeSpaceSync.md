@@ -21,7 +21,7 @@ var result=fsWin.getVolumeSpaceSync(volume);
 
 ### example
 ```javascript
-var fsWin=require('fsWin.node');
+var fsWin=require('fswin');
 var volume='c:\\\\'
 //sync
 var result=fsWin.getVolumeSpaceSync(volume);
