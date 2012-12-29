@@ -1,4 +1,4 @@
-**structure of `fsWin`:**
+**structure of `fswin`:**
 
 - `version`(string)
 - [`convertPath`](wiki/convertPath-and-convertPathSync)(and sync)
