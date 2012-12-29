@@ -32,7 +32,7 @@ var result=fsWin.findSync(pathToFind,[syncCallback]);
 ### example
 
 ```javascript
-var fsWin=require('fswin.node');
+var fsWin=require('fswin');
 var path='c:\\\\windows\\\\system32\\\\*';
 
 //list property names of the file object that the following functions will return.
