@@ -22,7 +22,7 @@ var succeeded=fsWin.ntfs.setCompressionSync(fileOrDir,[compress]);
 ### example
 
 ```javascript
-var fsWin=require('fsWin.node');
+var fsWin=require('fswin');
 var fileOrDir='d:\\\\test';
 
 //sync
