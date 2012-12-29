@@ -5,13 +5,13 @@ get the total space and free space of a volume **for the current user**. which m
 async:
 
 ```javascript
-fsWin.getVolumeSpace(volume,callback);
+fswin.getVolumeSpace(volume,callback);
 ```
 
 sync:
 
 ```javascript
-var result=fsWin.getVolumeSpaceSync(volume);
+var result=fswin.getVolumeSpaceSync(volume);
 ```
 
 - `volume` is a string that specifies the path to a volume.
@@ -21,14 +21,14 @@ var result=fsWin.getVolumeSpaceSync(volume);
 
 ### example
 ```javascript
-var fsWin=require('fswin');
+var fswin=require('fswin');
 var volume='c:\\\\'
 //sync
-var result=fsWin.getVolumeSpaceSync(volume);
+var result=fswin.getVolumeSpaceSync(volume);
 console.log('total space is: '+result.TOTAL+' Bytes, free sapce is'+result.FREE+' Bytes.');
 
 //async
-console.log(fsWin.getVolumeSpace(volume,function(result){
+console.log(fswin.getVolumeSpace(volume,function(result){
 	console.log('total space is: '+result.TOTAL+' Bytes, free sapce is'+result.FREE+' Bytes.');
 })?'job queued':'failed to queue job');
 ```
