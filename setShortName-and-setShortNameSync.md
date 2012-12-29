@@ -12,13 +12,13 @@ for details, see http://msdn.microsoft.com/en-us/library/aa365543
 async:
 
 ```javascript
-fsWin.ntfs.setShortName(pathToSet,[newShortName],[callback]);
+fswin.ntfs.setShortName(pathToSet,[newShortName],[callback]);
 ```
 
 sync:
 
 ```javascript
-var succeeded=fsWin.ntfs.setShortNameSync(pathToSet,[newShortName]);
+var succeeded=fswin.ntfs.setShortNameSync(pathToSet,[newShortName]);
 ```
 
 - `pathToSet` is a string that specifies the path to a file or directory.
@@ -29,15 +29,15 @@ var succeeded=fsWin.ntfs.setShortNameSync(pathToSet,[newShortName]);
 ### example
 
 ```javascript
-var fsWin=require('fswin');
+var fswin=require('fswin');
 var pathtoset='d:\\\\downloads';
 
 //sync version
-fsWin.findSync(pathtoset,function(file){
+fswin.findSync(pathtoset,function(file){
 	console.log('short name is: "'+file.SHORT_NAME+'"');
 });
-if(fsWin.ntfs.setShortNameSync(pathtoset,'12345')){
-	fsWin.findSync(pathtoset,function(file){
+if(fswin.ntfs.setShortNameSync(pathtoset,'12345')){
+	fswin.findSync(pathtoset,function(file){
 		console.log('new short name is: "'+file.SHORT_NAME+'"');
 	});
 }else{
@@ -45,12 +45,12 @@ if(fsWin.ntfs.setShortNameSync(pathtoset,'12345')){
 }
 
 //async version
-fsWin.findSync(pathtoset,function(file){
+fswin.findSync(pathtoset,function(file){
 	console.log('short name is: "'+file.SHORT_NAME+'"');
 });
-fsWin.ntfs.setShortName(pathtoset,'abcde',function(succeeded){
+fswin.ntfs.setShortName(pathtoset,'abcde',function(succeeded){
 	if(succeeded){
-		fsWin.findSync(pathtoset,function(file){
+		fswin.findSync(pathtoset,function(file){
 			console.log('new short name is: "'+file.SHORT_NAME+'"');
 		});
 	}else{
