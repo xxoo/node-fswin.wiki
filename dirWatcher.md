@@ -19,7 +19,7 @@ var watcher=new fsWin.dirWatcher(dirToWatch,callback,[options]);
 ### example
 
 ```javascript
-var fsWin=require('fsWin.node');
+var fsWin=require('fswin');
 var options={};
 options[fsWin.dirWatcher.options.WATCH_SUB_DIRECTORIES]=true;//watch the directory tree
 options[fsWin.dirWatcher.options.CHANGE_FILE_SIZE]=true;//watch file size changes, will fire in 'MODIFIED' event
