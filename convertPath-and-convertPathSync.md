@@ -5,13 +5,13 @@ converts paths between 8.3 name and long name. these functions require a filesys
 async:
 
 ```javascript
-fsWin.convertPath(pathToConvert,callback,[isLong]);
+fswin.convertPath(pathToConvert,callback,[isLong]);
 ```
 
 sync:
 
 ```javascript
-var result=fsWin.convertPathSync(pathToConvert,[isLong]);
+var result=fswin.convertPathSync(pathToConvert,[isLong]);
 ```
 
 - `pathToConvert` is a string that specifies the path to convert.
@@ -22,18 +22,18 @@ var result=fsWin.convertPathSync(pathToConvert,[isLong]);
 ### example
 
 ```javascript
-var fsWin=require('fsWin');
+var fswin=require('fswin');
 var paths=['C:\\\\PROGRA~1','C:\\\\program files\\\\Common Files','\\\\\\\\mycomputer\\\\sharefolder\\\\somedir\\\\anotherdir','c:\\\\','\\\\\\\\mycomputer\\\\sharefolder\\\\somedir','\\\\\\\\mycomputer\\\\sharedfolder\\\\'];
 var i;
 //test the sync version
 //note: if the path does not exist, this function will return an empty string.
 for(i=0;i<paths.length;i++){
-	console.log('the long name of "'+paths[i]+'" is: "'+fsWin.convertPathSync(paths[i],true)+'" and its short name is "'+fsWin.convertPathSync(paths[i])+'"');
+	console.log('the long name of "'+paths[i]+'" is: "'+fswin.convertPathSync(paths[i],true)+'" and its short name is "'+fswin.convertPathSync(paths[i])+'"');
 }
 //test the async version
 //note: this function returns false before the async call if error occurs
 for(i=0;i<paths.length;i++){
-	if(fsWin.convertPath(paths[i],function(result){
+	if(fswin.convertPath(paths[i],function(result){
 		this.convertPath(result,function(result2){
 			console.log('short name: "'+result+'" long name: "'+result2+'"');
 		},true);
