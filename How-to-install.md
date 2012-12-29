@@ -1,4 +1,4 @@
-the easiest way to install fsin is to use npm.
+the easiest way to install fswin is to use npm.
 but you need to make sure Visual C++ 2010 or later is already installed on your computer.
 
 ```npm install fswin```
