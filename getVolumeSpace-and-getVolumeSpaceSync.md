@@ -22,7 +22,7 @@ var result=fswin.getVolumeSpaceSync(volume);
 ### example
 ```javascript
 var fswin=require('fswin');
-var volume='c:\\\\'
+var volume='c:\\'
 //sync
 var result=fswin.getVolumeSpaceSync(volume);
 console.log('total space is: '+result.TOTAL+' Bytes, free sapce is'+result.FREE+' Bytes.');
