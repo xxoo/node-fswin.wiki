@@ -29,7 +29,7 @@ options[fswin.dirWatcher.options.CHANGE_CREATION]=false;//watch creation time ch
 options[fswin.dirWatcher.options.CHANGE_ATTRIBUTES]=false;//watch attributes changes, will fire in 'MODIFIED' event
 options[fswin.dirWatcher.options.CHANGE_SECUTITY]=false;//watch security changes, will fire in 'MODIFIED' event;
 var watcher=new fswin.dirWatcher(//the 'new' operator can be ignored
-	'c:\\\\windows',//the directory you are about to watch
+	'c:\\windows',//the directory you are about to watch
 	function(event,message){
 		if(event===fswin.dirWatcher.events.STARTED){
 			console.log('watcher started in: "'+message+'". on vista and latter, this message is a full path. and it could be different from the path that you passed in, as symlink will resolve to its target.');
