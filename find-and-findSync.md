@@ -33,7 +33,7 @@ var result=fswin.findSync(pathToFind,[syncCallback]);
 
 ```javascript
 var fswin=require('fswin');
-var path='c:\\\\windows\\\\system32\\\\*';
+var path='c:\\windows\\system32\\*';
 
 //list property names of the file object that the following functions will return.
 //for more infomation see http://msdn.microsoft.com/en-us/library/aa365740
