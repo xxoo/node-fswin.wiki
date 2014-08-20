@@ -38,7 +38,7 @@ var path='c:\\windows\\system32\\*';
 //list property names of the file object that the following functions will return.
 //for more infomation see http://msdn.microsoft.com/en-us/library/aa365740
 //the value of property 'REPARSE_POINT_TAG' could be one of 'CSV', 'DEDUP', 'DFS', 'DFSR', 'HSM', 'HSM2',
-//'MOUNT_POINT', 'NFS', 'SIS', 'SYMLINK', 'WIM', 'UNKNOWN' and ''(an empty string means no tag)
+//'MOUNT_POINT', 'NFS', 'PLACE_HOLDER', 'SIS', 'SYMLINK', 'WIM', 'UNKNOWN' and ''(an empty string means no tag)
 var n;
 for(n in fswin.find.returns){
 	console.log(fswin.find.returns[n]);
