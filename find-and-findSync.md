@@ -9,6 +9,8 @@ this mode is useful when you are listing many files or the callback has much wor
 during the process the file information might be outdated.
 if you don't want to waste another I/O on each file for doing this job, try this mode.
 
+NOTE: if you don't need to use wildcards, you may wanna try [`fswin.getAttribues`](getAttributes-and-getAttributesSync) for better performance.
+
 ### usage
 
 async:
