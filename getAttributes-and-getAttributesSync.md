@@ -1,0 +1,51 @@
+get attributes of a file or directory.
+
+NOTE: [`fswin.find`](find-and-findSync) will give you more information about the file or directory
+
+### usage
+
+async:
+
+```javascript
+fswin.getAttributes(path,callback);
+```
+
+sync:
+
+```javascript
+var result=fswin.getAttributesSync(path);
+```
+
+- `path` is a string specifies the file or directory.
+- `callback` is a function to make callback with. it takes only one argument `result`.
+- `result` is an Object when the path is accessible or undefined otherwise.
+
+### example
+
+```javascript
+var fswin=require('fswin');
+var path='c:\\';
+
+//sync
+var n;
+var result=fswin.getAttributesSync(path);
+if(result){
+	for(n in result){
+		console.log(n+': '+result[n]);
+	}
+}else{
+	console.log(path+' is unaccessible.');
+}
+
+//async
+console.log(fswin.getAttributes(path,function(result){
+	var n;
+	if(result){
+		for(n in result){
+			console.log(n+': '+result[n]);
+		}
+	}else{
+		console.log(path+' is unaccessible.');
+	}
+})?'job queued':'failed to queue job');
+```
