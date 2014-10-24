@@ -5,6 +5,7 @@
 - [`dirWatcher`](dirWatcher)(constructor)
 - [`find`](find-and-findSync)(and sync)
 - [`getVolumeSpace`](getVolumeSpace-and-getVolumeSpaceSync)(and sync)
+- [`getAttributes`](getAttributes-and-getAttributesSync)(and sync)
 - [`setAttributes`](setAttributes-and-setAttributesSync)(and sync)
 - [`splitPath`](splitPath)
 - `ntfs`(object)
