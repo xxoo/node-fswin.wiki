@@ -1,6 +1,6 @@
 get attributes of a file or directory.
 
-NOTE: [`fswin.find`](find-and-findSync) will give you more information about the file or directory
+NOTE: you may wanna use [`fswin.find`](find-and-findSync) for more information about the file or directory
 
 ### usage
 
