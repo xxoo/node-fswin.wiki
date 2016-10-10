@@ -1,6 +1,6 @@
 find files or directories by path.
 
-these functions are like the dir command. using wild cards are allowed.
+these functions are like the dir command. wild cards are allowed.
 both the block and non-block version contain a basic mode and progressive mode.
 
 basic mode will wait till the search finish and return all results in an array.
