@@ -44,7 +44,7 @@ var watcher=new fswin.dirWatcher(//the 'new' operator can be ignored
 		}else if(event===fswin.dirWatcher.events.RENAMED){
 			console.log('"'+message.OLD_NAME+'" is renamed to "'+message.NEW_NAME+'"');
 		}else if(event===fswin.dirWatcher.events.ENDED){
-			console.log('the watcher is about to quit. it is save to set the watcher to null or any other value now.');
+			console.log('the watcher is about to quit. it is safe to set the watcher to null or any other value now.');
 		}else if(event===fswin.dirWatcher.events.ERROR){
 			if(message===fswin.dirWatcher.errors.INITIALIZATION_FAILED){
 				console.log('failed to initialize the watcher. any failure during the initialization may case this error. such as the path is inaccessible or nonexistent.');
