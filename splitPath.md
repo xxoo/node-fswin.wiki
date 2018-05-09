@@ -21,6 +21,6 @@ var paths=['C:\\PROGRA~1','C:\\program files\\Common Files','\\\\mycomputer\\sha
 var i,splittedpath;
 for(i=0;i<paths.length;i++){
 	splittedpath=fswin.splitPath(paths[i]);
-	console.log(paths[i]+'" is splitted to "'+splittedpath[fswin.splitPath.returns.PARENT]+'" and "'+splittedpath[fswin.splitPath.returns.NAME]+'"');
+	console.log(paths[i]+'" is splitted to "'+splittedpath.PARENT+'" and "'+splittedpath.NAME+'"');
 }
 ```
