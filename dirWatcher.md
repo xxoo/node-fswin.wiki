@@ -20,37 +20,38 @@ var watcher=new fswin.dirWatcher(dirToWatch,callback,[options]);
 
 ```javascript
 var fswin=require('fswin');
-var options={};
-options[fswin.dirWatcher.options.WATCH_SUB_DIRECTORIES]=true;//watch the directory tree
-options[fswin.dirWatcher.options.CHANGE_FILE_SIZE]=true;//watch file size changes, will fire in 'MODIFIED' event
-options[fswin.dirWatcher.options.CHANGE_LAST_WRITE]=true;//watch last write time changes, will fire in 'MODIFIED' event
-options[fswin.dirWatcher.options.CHANGE_LAST_ACCESS]=false;//watch last access time changes, will fire in 'MODIFIED' event
-options[fswin.dirWatcher.options.CHANGE_CREATION]=false;//watch creation time changes, will fire in 'MODIFIED' event
-options[fswin.dirWatcher.options.CHANGE_ATTRIBUTES]=false;//watch attributes changes, will fire in 'MODIFIED' event
-options[fswin.dirWatcher.options.CHANGE_SECUTITY]=false;//watch security changes, will fire in 'MODIFIED' event;
+var options={
+	WATCH_SUB_DIRECTORIES: true,//watch the directory tree
+	CHANGE_FILE_SIZE: true,//watch file size changes, will fire in 'MODIFIED' event
+	CHANGE_LAST_WRITE: true,//watch last write time changes, will fire in 'MODIFIED' event
+	CHANGE_LAST_ACCESS: false,//watch last access time changes, will fire in 'MODIFIED' event
+	CHANGE_CREATION: false,//watch creation time changes, will fire in 'MODIFIED' event
+	CHANGE_ATTRIBUTES: false,//watch attributes changes, will fire in 'MODIFIED' event
+	CHANGE_SECUTITY: false//watch security changes, will fire in 'MODIFIED' event
+};
 var watcher=new fswin.dirWatcher(//the 'new' operator can be ignored
 	'c:\\windows',//the directory you are about to watch
 	function(event,message){
-		if(event===fswin.dirWatcher.events.STARTED){
+		if(event==='STARTED'){
 			console.log('watcher started in: "'+message+'". on vista and latter, this message is a full path. and it could be different from the path that you passed in, as symlink will resolve to its target.');
-		}else if(event===fswin.dirWatcher.events.MOVED){
+		}else if(event==='MOVED'){
 			console.log('the directory you are watching is moved to "'+message+'". this event will not fire on xp, and the message is also a full path. just like the "STARTED" event');
-		}else if(event===fswin.dirWatcher.events.ADDED){
+		}else if(event==='ADDED'){
 			console.log('"'+message+'" is added. it could be created or moved to here.');
-		}else if(event===fswin.dirWatcher.events.REMOVED){
+		}else if(event==='REMOVED'){
 			console.log('"'+message+'" is removed. it could be deleted or moved from here.');
-		}else if(event===fswin.dirWatcher.events.MODIFIED){
+		}else if(event==='MODIFIED'){
 			console.log('"'+message+'" is modified. this event does not contain any detail of what change is made.');
-		}else if(event===fswin.dirWatcher.events.RENAMED){
+		}else if(event==='RENAMED'){
 			console.log('"'+message.OLD_NAME+'" is renamed to "'+message.NEW_NAME+'"');
-		}else if(event===fswin.dirWatcher.events.ENDED){
+		}else if(event==='ENDED'){
 			console.log('the watcher is about to quit. it is safe to set the watcher to null or any other value now.');
-		}else if(event===fswin.dirWatcher.events.ERROR){
-			if(message===fswin.dirWatcher.errors.INITIALIZATION_FAILED){
+		}else if(event==='ERROR'){
+			if(message==='INITIALIZATION_FAILED'){
 				console.log('failed to initialize the watcher. any failure during the initialization may case this error. such as the path is inaccessible or nonexistent.');
-			}else if(message===fswin.dirWatcher.errors.UNABLE_TO_WATCH_SELF){
+			}else if(message==='UNABLE_TO_WATCH_SELF'){
 				console.log('failed to watch parent diectory. it means the "MOVED" event will nolonger fire. this error always occurs at the start up under winxp. since the GetFinalPathNameByHandleW API is not available.');
-			}else if(message===fswin.dirWatcher.errors.UNABLE_TO_CONTINUE_WATCHING){
+			}else if(message==='UNABLE_TO_CONTINUE_WATCHING'){
 				console.log('some error makes the watcher stop working. perhaps the directory you are watching is deleted or becoming inaccessible. the "ENDED" event will fire after this error.');
 			}
 		}
