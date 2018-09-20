@@ -10,7 +10,8 @@ then you need to clone the repo
 ```
 git clone https://github.com/xxoo/node-fswin.git
 ```
-finally you can build the source
+finally you can build the source.
+
 for nodejs:
 ```
 cd node-fswin
