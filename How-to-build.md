@@ -9,16 +9,15 @@ npm -g install node-gyp
 then you need to clone the repo
 ```
 git clone https://github.com/xxoo/node-fswin.git
+cd node-fswin
 ```
-finally you can build the source.
+finally you can build the source
 
 for nodejs:
 ```
-cd node-fswin
 node-gyp rebuild
 ```
 for electron:
 ```
-cd node-fswin
 node-gyp rebuild --target=x.x.x --dist-url=https://atom.io/download/electron
 ```
