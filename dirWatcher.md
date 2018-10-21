@@ -1,9 +1,8 @@
 a directory watcher that supplies some feature the `fs.watch()` doesn't have.
 
-- directory tree watching(with higher performance then recursion functions).
-- more events(including added, removed, modified, renamed).
-- with options.
-- also watches the directory itself, not only its children(this feature requires vista or latter).
+- more events(including added, removed, modified, renamed, moved).
+- more options(see below).
+- also watches the directory itself, not only its children.
 
 ### usage
 
