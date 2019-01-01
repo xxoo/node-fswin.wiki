@@ -32,9 +32,9 @@ var watcher=new fswin.dirWatcher(//the 'new' operator can be ignored
 	'c:\\windows',//the directory you are about to watch
 	function(event,message){
 		if(event==='STARTED'){
-			console.log('watcher started in: "'+message+'". on vista and latter, this message is a full path. and it could be different from the path that you passed in, as symlink will resolve to its target.');
+			console.log('watcher started in: "'+message+'". the message is a full path. and it could be different from the path that you passed in, as symlink will resolve to its target.');
 		}else if(event==='MOVED'){
-			console.log('the directory you are watching is moved to "'+message+'". this event will not fire on xp, and the message is also a full path. just like the "STARTED" event');
+			console.log('the directory you are watching is moved to "'+message+'". the message is a full path. just like the "STARTED" event');
 		}else if(event==='ADDED'){
 			console.log('"'+message+'" is added. it could be created or moved to here.');
 		}else if(event==='REMOVED'){
