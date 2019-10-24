@@ -4,7 +4,7 @@ set or delete the 8.3 name of a file or directory on a ntfs volume. these functi
 - require win7 or latter to remove an existing short name
 - the registry key `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem\NtfsDisable8dot3NameCreation` must be 0(the default value).
 
-for details, see http://msdn.microsoft.com/library/aa365543
+for details, see https://docs.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-setfileshortnamew
 
 
 ### usage
