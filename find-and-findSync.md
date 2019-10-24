@@ -38,7 +38,7 @@ var fswin=require('fswin');
 var path='c:\\windows\\system32\\*';
 
 //list property names of the file object that the following functions will return.
-//for more infomation see http://msdn.microsoft.com/library/aa365740
+//for more infomation see https://docs.microsoft.com/en-us/windows/win32/api/minwinbase/ns-minwinbase-win32_find_dataw
 //the value of property 'REPARSE_POINT_TAG' could be one of 'CSV', 'DEDUP', 'DFS', 'DFSR', 'HSM', 'HSM2',
 //'MOUNT_POINT', 'NFS', 'PLACE_HOLDER', 'SIS', 'SYMLINK', 'WIM', 'UNKNOWN' and ''(an empty string means no tag)
 var n;
