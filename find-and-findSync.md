@@ -3,7 +3,7 @@ find files or directories by path.
 these functions are like the dir command. wild cards are allowed.
 both the block and non-block version contain a basic mode and progressive mode.
 
-basic mode will wait till the search finish and return all results in an array.
+basic mode will wait till the search finishes and return all results in an array.
 the progressive mode will reutrn every single result as soon as it is available.
 this mode is useful when you are listing many files or the callback has much works to do.
 during the process the file information might be outdated.
@@ -25,7 +25,7 @@ sync:
 var result=fswin.findSync(pathToFind,[syncCallback]);
 ```
 
-- `pathToFind` is a string specifies the path to find. it may contain wildcards.
+- `pathToFind` is a string specifies the path to find. it may contains wildcards.
 - `isProgressiveMode` is a bollean value to determine whether to use progressive callback, the default value is false.
 - `callback` is a function to make callback with. in basic mode this function takes only one argument `result`. in progressive mode this function takes 2 arguments `event` and `message`. for details see example.
 - `syncCallback` is a function to make sync callback with. if this argument is specified, `fswin.findSync` will running in progressive mode. the `syncCallBack` function takes only one argument `file` to receive each file at a time. for example if there are 10 files found, this callback will be called 10 times. all callbacks return before the the main function returns.
