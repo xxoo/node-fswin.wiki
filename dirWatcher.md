@@ -49,7 +49,7 @@ var watcher=new fswin.dirWatcher(//the 'new' operator can be ignored
 			if(message==='INITIALIZATION_FAILED'){
 				console.log('failed to initialize the watcher. any failure during the initialization may case this error. such as the path is inaccessible or nonexistent.');
 			}else if(message==='UNABLE_TO_WATCH_SELF'){
-				console.log('failed to watch parent diectory. it means the "MOVED" event will nolonger fire. this error always occurs at the start up under winxp. since the GetFinalPathNameByHandleW API is not available.');
+				console.log('failed to watch parent directory. it means the "MOVED" event will no longer fire.');
 			}else if(message==='UNABLE_TO_CONTINUE_WATCHING'){
 				console.log('some error makes the watcher stop working. perhaps the directory you are watching is deleted or becoming inaccessible. the "ENDED" event will fire after this error.');
 			}
