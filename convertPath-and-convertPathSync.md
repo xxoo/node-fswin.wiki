@@ -33,8 +33,8 @@ for(i = 0; i<paths.length; i++){
 //test the async version
 //note: this function returns false before the async call if error occurs
 for(i = 0; i < paths.length; i++) {
-	if(fswin.convertPath(paths[i], function(result) {
-		this.convertPath(result, function(result2) {
+	if(fswin.convertPath(paths[i], function (result) {
+		this.convertPath(result, function (result2) {
 			console.log('short name: "' + result + '" long name: "' + result2 + '"');
 		}, true);
 	})) {
