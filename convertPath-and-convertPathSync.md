@@ -27,7 +27,7 @@ var paths = ['C:\\PROGRA~1', 'C:\\program files\\Common Files', '\\\\mycomputer\
 var i;
 //test the sync version
 //note: if the path does not exist, this function will return an empty string.
-for(i = 0; i<paths.length; i++){
+for(i = 0; i < paths.length; i++){
 	console.log('the long name of "' + paths[i] + '" is: "' + fswin.convertPathSync(paths[i], true) + '" and its short name is "' + fswin.convertPathSync(paths[i]) + '"');
 }
 //test the async version
