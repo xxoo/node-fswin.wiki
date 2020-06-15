@@ -12,13 +12,13 @@ for details, see https://docs.microsoft.com/en-us/windows/win32/api/winbase/nf-w
 async:
 
 ```javascript
-fswin.ntfs.setShortName(pathToSet,[newShortName],[callback]);
+fswin.ntfs.setShortName(pathToSet, [newShortName], [callback]);
 ```
 
 sync:
 
 ```javascript
-var succeeded=fswin.ntfs.setShortNameSync(pathToSet,[newShortName]);
+var succeeded = fswin.ntfs.setShortNameSync(pathToSet, [newShortName]);
 ```
 
 - `pathToSet` is a string that specifies the path to a file or directory.
@@ -29,31 +29,31 @@ var succeeded=fswin.ntfs.setShortNameSync(pathToSet,[newShortName]);
 ### example
 
 ```javascript
-var fswin=require('fswin');
-var pathtoset='d:\\downloads';
+var fswin = require('fswin');
+var pathtoset = 'd:\\downloads';
 
 //sync version
-fswin.findSync(pathtoset,function(file){
-	console.log('short name is: "'+file.SHORT_NAME+'"');
+fswin.findSync(pathtoset, function (file) {
+	console.log('short name is: "' + file.SHORT_NAME + '"');
 });
-if(fswin.ntfs.setShortNameSync(pathtoset,'12345')){
-	fswin.findSync(pathtoset,function(file){
-		console.log('new short name is: "'+file.SHORT_NAME+'"');
+if (fswin.ntfs.setShortNameSync(pathtoset, '12345')) {
+	fswin.findSync(pathtoset, function (file) {
+		console.log('new short name is: "' + file.SHORT_NAME + '"');
 	});
-}else{
+} else {
 	console.log('failed to set short name');
 }
 
 //async version
-fswin.findSync(pathtoset,function(file){
-	console.log('short name is: "'+file.SHORT_NAME+'"');
+fswin.findSync(pathtoset, function (file) {
+	console.log('short name is: "' + file.SHORT_NAME + '"');
 });
-fswin.ntfs.setShortName(pathtoset,'abcde',function(succeeded){
-	if(succeeded){
-		fswin.findSync(pathtoset,function(file){
-			console.log('new short name is: "'+file.SHORT_NAME+'"');
+fswin.ntfs.setShortName(pathtoset, 'abcde', function (succeeded) {
+	if (succeeded) {
+		fswin.findSync(pathtoset, function (file) {
+			console.log('new short name is: "' + file.SHORT_NAME + '"');
 		});
-	}else{
+	} else {
 		console.log('failed to set short name');
 	}
 });
