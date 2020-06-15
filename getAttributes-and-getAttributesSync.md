@@ -7,13 +7,13 @@ NOTE: you may wanna use [`fswin.find`](find-and-findSync) for more information a
 async:
 
 ```javascript
-fswin.getAttributes(path,callback);
+fswin.getAttributes(path, callback);
 ```
 
 sync:
 
 ```javascript
-var result=fswin.getAttributesSync(path);
+var result = fswin.getAttributesSync(path);
 ```
 
 - `path` is a string specifies the file or directory.
@@ -23,29 +23,29 @@ var result=fswin.getAttributesSync(path);
 ### example
 
 ```javascript
-var fswin=require('fswin');
-var path='c:\\';
+var fswin = require('fswin');
+var path = 'c:\\';
 
 //sync
 var n;
-var result=fswin.getAttributesSync(path);
-if(result){
-	for(n in result){
-		console.log(n+': '+result[n]);
+var result = fswin.getAttributesSync(path);
+if (result) {
+	for (n in result) {
+		console.log(n + ': ' + result[n]);
 	}
-}else{
-	console.log(path+' is unaccessible.');
+} else {
+	console.log(path + ' is unaccessible.');
 }
 
 //async
-console.log(fswin.getAttributes(path,function(result){
+console.log(fswin.getAttributes(path, function (result) {
 	var n;
-	if(result){
-		for(n in result){
-			console.log(n+': '+result[n]);
+	if (result) {
+		for (n in result) {
+			console.log(n + ': ' + result[n]);
 		}
-	}else{
-		console.log(path+' is unaccessible.');
+	} else {
+		console.log(path + ' is unaccessible.');
 	}
-})?'job queued':'failed to queue job');
+}) ? 'job queued' : 'failed to queue job');
 ```
