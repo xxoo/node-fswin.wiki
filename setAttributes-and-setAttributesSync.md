@@ -27,7 +27,7 @@ var pathToFileOrDir = 'd:\\test.txt';
 var attributes = {
 	IS_ARCHIVED: true, //true means yes
 	IS_HIDDEN: false, //false means no
-	//IS_NOT_CONTENT_INDEXED:true,//remove this attribute if you don't want to change it
+	//IS_NOT_CONTENT_INDEXED: true, //remove this attribute if you don't want to change it
 	IS_OFFLINE: false,
 	IS_READ_ONLY: true,
 	IS_SYSTEM: false,
