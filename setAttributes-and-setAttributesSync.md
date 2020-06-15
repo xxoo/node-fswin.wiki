@@ -5,13 +5,13 @@ set attributes of a file or directory.
 async:
 
 ```javascript
-fsWin.setAttributes(pathToFileOrDir,attributes,[callback]);
+fsWin.setAttributes(pathToFileOrDir, attributes, [callback]);
 ```
 
 sync:
 
 ```javascript
-var succeeded=fsWin.setAttributesSync(pathToFileOrDir,attributes);
+var succeeded = fsWin.setAttributesSync(pathToFileOrDir, attributes);
 ```
 
 - `pathToFileOrDir` is a string that specifies the path to a file to directory.
@@ -22,23 +22,23 @@ var succeeded=fsWin.setAttributesSync(pathToFileOrDir,attributes);
 ### example
 
 ```javascript
-var fsWin=require('fswin');
-var pathToFileOrDir='d:\\test.txt';
-var attributes={
-	IS_ARCHIVED:true,//true means yes
-	IS_HIDDEN:false,//false means no
+var fsWin = require('fswin');
+var pathToFileOrDir = 'd:\\test.txt';
+var attributes = {
+	IS_ARCHIVED: true, //true means yes
+	IS_HIDDEN: false, //false means no
 	//IS_NOT_CONTENT_INDEXED:true,//remove this attribute if you don't want to change it
-	IS_OFFLINE:false,
-	IS_READ_ONLY:true,
-	IS_SYSTEM:false,
-	IS_TEMPORARY:true
+	IS_OFFLINE: false,
+	IS_READ_ONLY: true,
+	IS_SYSTEM: false,
+	IS_TEMPORARY: true
 };
 
 //sync
-console.log(fsWin.setAttributesSync(pathToFileOrDir,attributes)?'done':'can not set');
+console.log(fsWin.setAttributesSync(pathToFileOrDir, attributes) ? 'done' : 'can not set');
 
 //async
-console.log(fsWin.setAttributes(pathToFileOrDir,attributes,function(succeeded){
-	console.log(succeeded?'done':'can not set');
-})?'job queued':'failed to queue job');
+console.log(fsWin.setAttributes(pathToFileOrDir, attributes, function (succeeded) {
+	console.log(succeeded ? 'done' : 'can not set');
+}) ? 'job queued' : 'failed to queue job');
 ```
