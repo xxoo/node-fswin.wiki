@@ -1,0 +1,35 @@
+add sparse attribute to a file on a NTFS Volume.
+
+### usage
+
+async:
+
+```javascript
+fswin.ntfs.setSparse(file, callback, [create]);
+```
+
+sync:
+
+```javascript
+var succeeded = fswin.ntfs.setSparseSync(file, [create]);
+```
+
+- `file` is a string that specifies a file.
+- `callback` is a function to make callback with. it takes only one argument `succeeded`.
+- `create` is a boolean value to determine whether to create an new file when `file` does not exist.
+- `succeeded` is a boolean value to indicate whether the operation is succeeded.
+
+### example
+
+```javascript
+var fswin = require('fswin');
+var file = 'd:\\test';
+
+//sync
+console.log(fswin.ntfs.setSparseSync(fileOrDir) ? 'succeeded' : 'failed');
+
+//async
+console.log(fswin.ntfs.setSparse(fileOrDir, function (succeeded) {
+	console.log(succeeded ? 'succeeded' : 'failed');
+}) ? 'job queued' : 'failed to queue job');
+```
