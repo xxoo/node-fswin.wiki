@@ -12,3 +12,4 @@
     - [`getCompressedSize`](getCompressedSize-and-getCompressedSizeSync)(function)
     - [`setCompression`](setCompression-and-setCompressionSync)(function)
     - [`setShortName`](setShortName-and-setShortNameSync)(function)
+    - [`setSparse`](setSparse-and-setSparseSync)(function)
