@@ -26,10 +26,10 @@ var fswin = require('fswin');
 var file = 'd:\\test';
 
 //sync
-console.log(fswin.ntfs.setSparseSync(fileOrDir) ? 'succeeded' : 'failed');
+console.log(fswin.ntfs.setSparseSync(file) ? 'succeeded' : 'failed');
 
 //async
-console.log(fswin.ntfs.setSparse(fileOrDir, function (succeeded) {
+console.log(fswin.ntfs.setSparse(file, function (succeeded) {
 	console.log(succeeded ? 'succeeded' : 'failed');
 }) ? 'job queued' : 'failed to queue job');
 ```
