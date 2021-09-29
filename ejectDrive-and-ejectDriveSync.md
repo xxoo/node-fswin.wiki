@@ -1,0 +1,36 @@
+eject a drive by the specific drive letter.
+
+### usage
+
+async:
+
+```javascript
+fswin.ejectDrive(letter, method, callback);
+```
+
+sync:
+
+```javascript
+var result = fswin.ejectDriveSync(letter, method);
+```
+
+- `letter` is a letter of the alphabet to determine which drive to eject.
+- `method` is an integer between 0 to 2 to determine which method to use.
+> 0. use `DeviceIoControl`;
+> 1. use `CM_Request_Device_EjectW` or `CM_Query_And_Remove_SubTreeW`;
+> 2. use `HotPlugEjectDevice` from `HotPlug.dll`.
+- `callback` is a function to make callback with. it takes only one argument `result`.
+- `result` is a boolean value to indicate whether the operation is succeeded.
+
+### example
+
+```javascript
+var fswin = require('fswin');
+var letter = 'e';
+
+//sync
+console.log(fswin.ejectDriveSync(letter, 1));
+
+//async
+fswin.ejectDrive(letter, 2, console.log);
+```
