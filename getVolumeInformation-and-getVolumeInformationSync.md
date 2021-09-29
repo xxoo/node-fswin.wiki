@@ -5,16 +5,16 @@ get information of the specific volume.
 async:
 
 ```javascript
-fswin.getVolumeInformation(volume, callback);
+fswin.getVolumeInformation(path, callback);
 ```
 
 sync:
 
 ```javascript
-var result = fswin.getVolumeInformationSync(volume);
+var result = fswin.getVolumeInformationSync(path);
 ```
 
-- `volume` is a string specifies a volume.
+- `path` is the root path of a volume.
 - `callback` is a function to make callback with. it takes only one argument `result`.
 - `result` is an Object when the path is accessible or undefined otherwise.
 
@@ -22,11 +22,11 @@ var result = fswin.getVolumeInformationSync(volume);
 
 ```javascript
 var fswin = require('fswin');
-var volume = 'c:';
+var path = 'c:\\';
 
 //sync
-console.log(fswin.getVolumeInformationSync(volume));
+console.log(fswin.getVolumeInformationSync(path));
 
 //async
-fswin.getVolumeInformation(volume, console.log);
+fswin.getVolumeInformation(path, console.log);
 ```
