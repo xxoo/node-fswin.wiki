@@ -28,5 +28,5 @@ var path = 'c:\\';
 console.log(fswin.getVolumeInformationSync(path));
 
 //async
-fswin.getVolumeInformationSync(path, console.log);
+fswin.getVolumeInformation(path, console.log);
 ```
