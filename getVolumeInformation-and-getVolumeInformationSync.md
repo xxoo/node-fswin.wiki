@@ -1,4 +1,4 @@
-get volume information for the specific root path.
+get information of the specific volume.
 
 ### usage
 
