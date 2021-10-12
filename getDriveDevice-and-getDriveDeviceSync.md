@@ -1,4 +1,4 @@
-get parent device id of the specific drive.
+get device path and device id of the specific drive.
 
 ### usage
 
@@ -25,8 +25,8 @@ var fswin = require('fswin');
 var letter = 'c';
 
 //sync
-console.log(fswin.getDriveParentDeviceSync(letter));
+console.log(fswin.getDriveDeviceSync(letter));
 
 //async
-fswin.getDriveParentDevice(letter, console.log);
+fswin.getDriveDevice(letter, console.log);
 ```
