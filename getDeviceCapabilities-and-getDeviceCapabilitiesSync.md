@@ -22,7 +22,7 @@ var result = fswin.getDeviceCapabilitiesSync(id);
 
 ```javascript
 var fswin = require('fswin');
-var id = fswin.getDriveParentDevice('c');
+var id = fswin.getDriveDeviceSync('c').parentDeviceId;
 
 //sync
 console.log(fswin.getDeviceCapabilitiesSync(id));
