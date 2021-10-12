@@ -5,13 +5,13 @@ get properties of the specific drive.
 async:
 
 ```javascript
-fswin.getStroageProperties(path, properties, callback);
+fswin.getStorageProperties(path, properties, callback);
 ```
 
 sync:
 
 ```javascript
-var result = fswin.getStroagePropertiesSync(path, properties);
+var result = fswin.getStoragePropertiesSync(path, properties);
 ```
 
 - `path` is the device path of a drive. which is usually start with `\\?\` or `\\.\`.
@@ -43,8 +43,8 @@ var properties = {
 };
 
 //sync
-console.log(fswin.getStroagePropertiesSync(path, properties));
+console.log(fswin.getStoragePropertiesSync(path, properties));
 
 //async
-fswin.getStroageProperties(path, properties, console.log);
+fswin.getStorageProperties(path, properties, console.log);
 ```
