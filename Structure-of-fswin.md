@@ -7,6 +7,7 @@
 - [`getLogicalDriveList`](getLogicalDriveList-and-getLogicalDriveListSync)(function)
 - [`getDriveDevice`](getDriveDevice-and-getDriveDeviceSync)(function)
 - [`getDeviceCapabilities`](getDeviceCapabilities-and-getDeviceCapabilitiesSync)(function)
+- [`getStorageProperties`](getStorageProperties-and-getStoragePropertiesSync)(function)
 - [`getVolumeInformation`](getVolumeInformation-and-getVolumeInformationSync)(function)
 - [`getVolumeSpace`](getVolumeSpace-and-getVolumeSpaceSync)(function)
 - [`setVolumeLabel`](setVolumeLabel-and-setVolumeLabelSync)(function)
