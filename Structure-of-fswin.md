@@ -5,7 +5,7 @@
 - [`dirWatcher`](dirWatcher)(constructor)
 - [`find`](find-and-findSync)(function)
 - [`getLogicalDriveList`](getLogicalDriveList-and-getLogicalDriveListSync)(function)
-- [`getDriveParentDevice`](getDriveParentDevice-and-getDriveParentDeviceSync)(function)
+- [`getDriveDevice`](getDriveDevice-and-getDriveDeviceSync)(function)
 - [`getDeviceCapabilities`](getDeviceCapabilities-and-getDeviceCapabilitiesSync)(function)
 - [`getVolumeInformation`](getVolumeInformation-and-getVolumeInformationSync)(function)
 - [`getVolumeSpace`](getVolumeSpace-and-getVolumeSpaceSync)(function)
