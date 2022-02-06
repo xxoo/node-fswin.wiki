@@ -31,7 +31,9 @@ var attributes = {
 	IS_OFFLINE: false,
 	IS_READ_ONLY: true,
 	IS_SYSTEM: false,
-	IS_TEMPORARY: true
+	IS_TEMPORARY: true,
+	IS_UNPINNED: true,
+	IS_PINNED: false
 };
 
 //sync
