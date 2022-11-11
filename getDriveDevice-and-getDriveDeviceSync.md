@@ -5,13 +5,13 @@ get device path and device id of the specific drive.
 async:
 
 ```javascript
-fswin.getDriveParentDevice(letter, callback);
+fswin.getDriveDevice(letter, callback);
 ```
 
 sync:
 
 ```javascript
-var result = fswin.getDriveParentDeviceSync(letter);
+var result = fswin.getDriveDeviceSync(letter);
 ```
 
 - `letter` is a letter of the alphabet.
