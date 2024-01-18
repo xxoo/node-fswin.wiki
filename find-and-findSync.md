@@ -9,7 +9,7 @@ this mode is useful when you are listing many files or the callback has much wor
 during the process the file information might be outdated.
 if you don't want to waste another I/O on each file for doing this job, try this mode.
 
-the value of property 'REPARSE_POINT_TAG' could be one of 'CSV', 'DEDUP', 'DFS', 'DFSR', 'HSM', 'HSM2', 'MOUNT_POINT', 'NFS', 'PLACE_HOLDER', 'SIS', 'SYMLINK', 'WIM', 'UNKNOWN' and ''(an empty string means no tag).
+the value of property `REPARSE_POINT_TAG` could be one of `CSV`, `DEDUP`, `DFS`, `DFSR`, `HSM`, `HSM2`, `MOUNT_POINT`, `NFS`, `PLACE_HOLDER`, `SIS`, `SYMLINK`, `WIM`, `UNKNOWN` and an empty string(which means no tag).
 for more infomation see https://docs.microsoft.com/en-us/windows/win32/api/minwinbase/ns-minwinbase-win32_find_dataw
 
 NOTE: if you don't need to use wildcards, you may wanna try [`fswin.getAttribues`](getAttributes-and-getAttributesSync) for better performance.
