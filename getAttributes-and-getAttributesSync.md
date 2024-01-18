@@ -34,18 +34,19 @@ if (result) {
 		console.log(n + ': ' + result[n]);
 	}
 } else {
-	console.log(path + ' is unaccessible.');
+	console.log(path + ' is inaccessible.');
 }
 
 //async
-console.log(fswin.getAttributes(path, function (result) {
+var working = fswin.getAttributes(path, function (result) {
 	var n;
 	if (result) {
 		for (n in result) {
 			console.log(n + ': ' + result[n]);
 		}
 	} else {
-		console.log(path + ' is unaccessible.');
+		console.log(path + ' is inaccessible.');
 	}
-}) ? 'job queued' : 'failed to queue job');
+});
+console.log(working ? 'job queued' : 'failed to queue job');
 ```
