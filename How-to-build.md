@@ -1,6 +1,6 @@
-first you need to install [Visual Studio](http://www.visualstudio.com) 2010 or later.
+first you need to install [Visual Studio](http://www.visualstudio.com) 2019 or later.
 
-then you need to install [Python](https://www.python.org/downloads/windows) 2.7.3 or later(not 3.x)
+then you need to install [Python](https://www.python.org/downloads/windows)
 
 then you need to install node-gyp
 ```
@@ -13,11 +13,12 @@ cd node-fswin
 ```
 finally you can build the source
 
-for nodejs:
+for `node.js`:
 ```
 node-gyp rebuild
 ```
-for electron:
+for `electron`:
 ```
 node-gyp rebuild --target=x.x.x --dist-url=https://atom.io/download/electron
 ```
+for `nw.js` please follow the [official document](https://nwjs.readthedocs.io/en/latest/For%20Users/Advanced/Use%20Native%20Node%20Modules/)
