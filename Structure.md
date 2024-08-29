@@ -1,5 +1,3 @@
-## Structure
-
 **`fswin` is an object that has following properties. click on links to see usage and examples.**
 
 - `version`(string)
