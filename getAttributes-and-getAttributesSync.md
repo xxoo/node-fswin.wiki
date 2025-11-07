@@ -17,8 +17,8 @@ var result = fswin.getAttributesSync(path);
 ```
 
 - `path` is a string specifies the file or directory.
-- `callback` is a function to make callback with. it takes only one argument `result`.
-- `result` is an Object when the path is accessible or undefined otherwise.
+- `callback` is a function that takes only one argument `result`.
+- `result` is an Object when the path is accessible or null otherwise.
 
 ### example
 
