@@ -15,8 +15,8 @@ var result = fswin.ntfs.getCompressedSizeSync(file);
 ```
 
 - `file` is a string that specifies the path to a file
-- `callback` is a function to make callback with. it takes only one argument `result`
-- `result` is a number to indicate the commpressed size of the file.
+- `callback` is a function that takes only one argument `result`
+- `result` is a number to indicate the commpressed size of the file or null when failed.
 
 ### example
 ```javascript
