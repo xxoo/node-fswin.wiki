@@ -12,7 +12,7 @@ var watcher = new fswin.dirWatcher(dirToWatch, callback, [options]);
 
 - `watcher` is an object that is constructed by `fswin.dirWatcher`. it has a method `close()`.
 - `dirToWatch` is a string that specifies a directory you want to watch.
-- `callback` is a function to make callback with. it takes 2 arguments `event` and `message`. see the example for details.
+- `callback` is a function that takes 2 arguments `event` and `message`. see the example for details.
 - `options` is not required, see the example for details.
 
 ### example
