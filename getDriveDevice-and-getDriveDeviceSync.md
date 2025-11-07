@@ -15,8 +15,8 @@ var result = fswin.getDriveDeviceSync(letter);
 ```
 
 - `letter` is a letter of the alphabet.
-- `callback` is a function to make callback with. it takes only one argument `result`.
-- `result` is an object that contains `deviceNumber`, `devicePath`, `deviceId`, `parentDeviceId` of the drive.
+- `callback` is a function that takes only one argument `result`.
+- `result` is an object that contains `deviceNumber`, `devicePath`, `deviceId`, `parentDeviceId` of the drive or null when failed.
 
 ### example
 
