@@ -15,7 +15,7 @@ var succeeded = fswin.ntfs.setSparseSync(file, [create]);
 ```
 
 - `file` is a string that specifies a file.
-- `callback` is a function to make callback with. it takes only one argument `succeeded`.
+- `callback` is a function that takes only one argument `succeeded`.
 - `create` is a boolean value to determine whether to create an new file when `file` does not exist.
 - `succeeded` is a boolean value to indicate whether the operation is succeeded.
 
