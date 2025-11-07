@@ -23,8 +23,8 @@ var succeeded = fswin.ntfs.setShortNameSync(pathToSet, [newShortName]);
 
 - `pathToSet` is a string that specifies the path to a file or directory.
 - `newShortName` is a string to determine the new short name. if this argument is not supplied, the function will try to remove the short name.
-- `callback` is a function to make callback with. it takes only one argument `succeeded`.
-- `succeeded` is a bollean value that indicates whether the `newShortName` is been successfully set.
+- `callback` is a function that takes only one argument `succeeded`.
+- `succeeded` is a boolean value that indicates whether the `newShortName` is been successfully set.
 
 ### example
 
