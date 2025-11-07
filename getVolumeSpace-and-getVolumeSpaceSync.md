@@ -15,8 +15,8 @@ var result = fswin.getVolumeSpaceSync(volume);
 ```
 
 - `path` is the root path of a volume.
-- `callback` is a function to make callback with. it takes only one argument `result`.
-- `result` is an object that contains to properties: `TOTAL` and `FREE`.
+- `callback` is a function that takes only one argument `result`.
+- `result` is an object that contains 2 properties: `TOTAL` and `FREE` or null when the volume is inaccessible.
 
 
 ### example
