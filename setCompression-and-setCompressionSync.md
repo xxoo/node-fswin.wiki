@@ -15,7 +15,7 @@ var succeeded = fswin.ntfs.setCompressionSync(fileOrDir, [compress], [create]);
 ```
 
 - `fileOrDir` is a string that specifies a file or directory.
-- `callback` is a function to make callback with. it takes only one argument `succeeded`.
+- `callback` is a function that takes only one argument `succeeded`.
 - `compress` is a boolean value to determine whether to compress or decompress.
 - `create` is a boolean value to determine whether to create an new file when `fileOrDir` does not exist.
 - `succeeded` is a boolean value to indicate whether the operation is succeeded.
