@@ -16,7 +16,7 @@ var result = fswin.setVolumeLabelSync(volume, label);
 
 - `path` is the root path of a volume.
 - `label` is a string you want to label the volume.
-- `callback` is a function to make callback with. it takes only one argument `result`.
+- `callback` is a function that takes only one argument `result`.
 - `result` is a boolean value to indicate whether the operation is succeeded.
 
 
