@@ -15,8 +15,8 @@ var result = fswin.getVolumeInformationSync(path);
 ```
 
 - `path` is the root path of a volume.
-- `callback` is a function to make callback with. it takes only one argument `result`.
-- `result` is an Object when the path is accessible or undefined otherwise.
+- `callback` is a function that takes only one argument `result`.
+- `result` is an Object when the path is accessible or null otherwise.
 
 ### example
 
