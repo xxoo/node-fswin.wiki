@@ -14,7 +14,7 @@ sync:
 var result = fswin.getLogicalDriveListSync();
 ```
 
-- `callback` is a function to make callback with. it takes only one argument `result`.
+- `callback` is a function that takes only one argument `result`.
 - `result` is an object to store all drive letters and their types.
 
 ### example
