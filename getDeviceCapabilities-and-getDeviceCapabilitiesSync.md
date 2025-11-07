@@ -15,8 +15,8 @@ var result = fswin.getDeviceCapabilitiesSync(id);
 ```
 
 - `id` the instance id of a device.
-- `callback` is a function to make callback with. it takes only one argument `result`.
-- `result` is an object to store capabilities information.
+- `callback` is a function that takes only one argument `result`.
+- `result` is an object to store capabilities information or null when failed.
 
 ### example
 
