@@ -2,10 +2,16 @@ get device path and device id of the specific drive.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.getDriveDevice(letter, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.getDriveDeviceAsync(letter);
 ```
 
 sync:
