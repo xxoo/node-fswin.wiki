@@ -9,10 +9,16 @@ for details, see https://docs.microsoft.com/en-us/windows/win32/api/winbase/nf-w
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.ntfs.setShortName(pathToSet, [newShortName], [callback]);
+```
+
+async:
+
+```javascript
+var succeeded = await fswin.ntfs.setShortNameAsync(pathToSet, [newShortName]);
 ```
 
 sync:
