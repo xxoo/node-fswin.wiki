@@ -2,10 +2,16 @@ converts paths between 8.3 name and long name. these functions require a filesys
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.convertPath(pathToConvert, callback, [isLong]);
+```
+
+async:
+
+```javascript
+var result = await fswin.convertPathAsync(pathToConvert, [isLong]);
 ```
 
 sync:
