@@ -2,10 +2,16 @@ get device capabilities information by instance id.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.getDeviceCapabilities(id, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.getDeviceCapabilitiesAsync(id);
 ```
 
 sync:
