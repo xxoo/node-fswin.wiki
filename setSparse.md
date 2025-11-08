@@ -2,7 +2,7 @@ add sparse attribute to a file on a NTFS Volume.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.ntfs.setSparse(file, callback, [create]);
