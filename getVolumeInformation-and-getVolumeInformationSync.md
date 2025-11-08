@@ -2,10 +2,16 @@ get information of the specific volume.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.getVolumeInformation(path, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.getVolumeInformationAsync(path);
 ```
 
 sync:
