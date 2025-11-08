@@ -2,10 +2,16 @@ get the total space and free space of a volume **for the current user**. which m
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.getVolumeSpace(path, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.getVolumeSpaceAsync(volume);
 ```
 
 sync:
