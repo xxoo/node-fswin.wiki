@@ -16,10 +16,16 @@ NOTE: if you don't need to use wildcards, you may wanna try [`fswin.getAttribues
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.find(pathToFind, callback, [isProgressiveMode]);
+```
+
+async:
+
+```javascript
+var result = await fswin.findAsync(pathToFind);
 ```
 
 sync:
