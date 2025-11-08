@@ -2,10 +2,16 @@ get the on disk size of an NTFS compressed file. if the file is not compressed, 
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.ntfs.getCompressedSize(file, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.ntfs.getCompressedSizeAsync(file);
 ```
 
 sync:
