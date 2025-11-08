@@ -2,10 +2,16 @@ get properties of the specific drive.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.getStorageProperties(path, properties, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.getStoragePropertiesAsync(path, properties);
 ```
 
 sync:
