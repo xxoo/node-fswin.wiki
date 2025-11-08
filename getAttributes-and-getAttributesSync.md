@@ -4,10 +4,16 @@ NOTE: you may wanna use [`fswin.find`](find-and-findSync) for more information a
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.getAttributes(path, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.getAttributesAsync(path);
 ```
 
 sync:
