@@ -8,6 +8,12 @@ async:
 fswin.ntfs.setSparse(file, callback, [create]);
 ```
 
+async:
+
+```javascript
+var succeeded = await fswin.ntfs.setSparseAsync(file, [create]);
+```
+
 sync:
 
 ```javascript
