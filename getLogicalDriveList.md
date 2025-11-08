@@ -2,10 +2,16 @@ get all logical drive letters and their types.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.getLogicalDriveList(callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.getLogicalDriveListAsync();
 ```
 
 sync:
