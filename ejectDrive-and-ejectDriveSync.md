@@ -2,10 +2,16 @@ eject a drive by the specific drive letter.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.ejectDrive(letter, method, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.ejectDriveAsync(letter, method);
 ```
 
 sync:
