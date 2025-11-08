@@ -2,16 +2,22 @@ set attributes of a file or directory.
 
 ### usage
 
+callback:
+
+```javascript
+fswin.setAttributes(pathToFileOrDir, attributes, [callback]);
+```
+
 async:
 
 ```javascript
-fsWin.setAttributes(pathToFileOrDir, attributes, [callback]);
+var succeeded = await fswin.setAttributesAsync(pathToFileOrDir, attributes);
 ```
 
 sync:
 
 ```javascript
-var succeeded = fsWin.setAttributesSync(pathToFileOrDir, attributes);
+var succeeded = fswin.setAttributesSync(pathToFileOrDir, attributes);
 ```
 
 - `pathToFileOrDir` is a string that specifies the path to a file to directory.
@@ -22,7 +28,7 @@ var succeeded = fsWin.setAttributesSync(pathToFileOrDir, attributes);
 ### example
 
 ```javascript
-var fsWin = require('fswin');
+var fswin = require('fswin');
 var pathToFileOrDir = 'd:\\test.txt';
 var attributes = {
 	IS_ARCHIVED: true, //true means yes
@@ -37,10 +43,10 @@ var attributes = {
 };
 
 //sync
-console.log(fsWin.setAttributesSync(pathToFileOrDir, attributes) ? 'done' : 'can not set');
+console.log(fswin.setAttributesSync(pathToFileOrDir, attributes) ? 'done' : 'can not set');
 
 //async
-console.log(fsWin.setAttributes(pathToFileOrDir, attributes, function (succeeded) {
+console.log(fswin.setAttributes(pathToFileOrDir, attributes, function (succeeded) {
 	console.log(succeeded ? 'done' : 'can not set');
 }) ? 'job queued' : 'failed to queue job');
 ```
