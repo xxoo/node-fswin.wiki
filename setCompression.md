@@ -2,10 +2,16 @@ compress or decompress a file or directory on a NTFS Volume.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.ntfs.setCompression(fileOrDir, callback, [compress], [create]);
+```
+
+async:
+
+```javascript
+var succeeded = await fswin.ntfs.setCompressionAsync(fileOrDir, [compress], [create]);
 ```
 
 sync:
