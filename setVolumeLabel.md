@@ -2,10 +2,16 @@ change label for the specific volume.
 
 ### usage
 
-async:
+callback:
 
 ```javascript
 fswin.setVolumeLabel(path, label, callback);
+```
+
+async:
+
+```javascript
+var result = await fswin.setVolumeLabelAsync(volume, label);
 ```
 
 sync:
