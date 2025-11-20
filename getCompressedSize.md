@@ -1,4 +1,4 @@
-get the on disk size of an NTFS compressed file. if the file is not compressed, these functions will return the same value as the file's real size. if the file does not exist or is unaccessable, the return value will be 0.
+get the on disk size of an NTFS compressed file. if the file is not compressed, these functions will return the same value as the file's real size. if the file does not exist or is inaccessible, the return value will be null.
 
 ### usage
 
